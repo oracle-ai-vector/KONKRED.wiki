@@ -489,13 +489,5 @@ Operational AI Infrastructure
 Systems that execute.
 ```
 
----
 
-حالا این نماینده‌ی برند هست.![alt](url)
-***
-
-***
-
-***
-> 
-***
+<img width="1376" height="768" alt="gemini-3-pro-image-preview (nano-banana-pro)_b_Create_a_minimal_bru" src="https://github.com/user-attachments/assets/1ad35ce2-2658-450c-a817-3b9e0ee8644e" />
